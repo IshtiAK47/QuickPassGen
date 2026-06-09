@@ -1,4 +1,10 @@
-# Modern Password Generator
+## Student Information
+
+- Ishtiak Mahmood
+- ID: B220102002
+- Department of ICT, Session 22-23
+
+# QuickPassGen
 
 The project is a Modern Password Generator built using vanilla frontend technologies.
 
